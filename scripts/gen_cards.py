@@ -87,8 +87,8 @@ TILES = [
                    ], accent=BLUE)),
 
     # Logros
-    ("htb", dict(eyebrow="HTB · Skilled", title="Nivel 44",
-                 lines=["22 máquinas completadas", "12 retos completados"], accent=LIME, solid=True)),
+    ("htb", dict(eyebrow="HTB · Professional", title="Nivel 46",
+                 lines=["23 máquinas completadas", "12 retos completados"], accent=LIME, solid=True)),
     ("academy", dict(eyebrow="HTB Academy", title="Pentesting web",
                      lines=["Ruta de pentesting de aplicaciones web"], accent=PURPLE, progress=(6, 20))),
     ("ejpt", dict(eyebrow="Siguiente", title="eJPT",
