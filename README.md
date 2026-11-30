@@ -25,6 +25,10 @@
 <td width="50%"><a href="https://github.com/foxploit/overthewire-solver"><img src="cards/natas.svg" width="100%" alt="Natas auto-solver: solucionador en Python para OverTheWire Natas. Repo público." /></a></td>
 <td width="50%"><a href="https://github.com/tailscale/tailscale-android/pull/892"><img src="cards/tailscale.svg" width="100%" alt="Fix de DNS en Tailscale: PR #892 en tailscale-android que corrige el DNS al cambiar de Wi-Fi." /></a></td>
 </tr>
+<tr>
+<td width="50%"><a href="https://github.com/foxploit/eJPT_Framework"><img src="cards/ejpt-framework.svg" width="100%" alt="eJPT Framework: framework para preparar el eJPT. Repo público." /></a></td>
+<td width="50%"></td>
+</tr>
 </table>
 
 # Proyectos Privados

@@ -68,6 +68,8 @@ TILES = [
                       lines=["PortSwigger · picoCTF · Spooky CTF", "HackTheBox · TryHackMe"], accent=PURPLE)),
     ("natas", dict(eyebrow="GitHub · público", title="Natas auto-solver",
                    lines=["Python: cookies, encoding,", "traversal y fuzzing"], accent=PURPLE)),
+    ("ejpt-framework", dict(eyebrow="GitHub · público", title="eJPT Framework",
+                    lines=["Herramienta de reconocimiento inicial", "Pensada para la fase de enumeración del eJPT"], accent=PURPLE)),
     ("tailscale", dict(eyebrow="PR · tailscale-android", title="Fix de DNS en Tailscale",
                        lines=["Corrige el DNS roto al cambiar de Wi-Fi", "Un usuario lo usa como referencia"], accent=BLUE)),
 
