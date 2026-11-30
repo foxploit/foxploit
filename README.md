@@ -47,7 +47,7 @@
 
 <table>
 <tr>
-<td width="50%"><img src="cards/htb.svg" width="100%" alt="HackTheBox: rango Skilled, nivel 44, 22 máquinas y 12 retos completados." /></td>
+<td width="50%"><img src="cards/htb.svg" width="100%" alt="HackTheBox: rango Professional, nivel 46, 23 máquinas y 12 retos completados." /></td>
 <td width="50%"><img src="cards/academy.svg" width="100%" alt="HTB Academy: ruta de pentesting web, 6 de 20 módulos completados." /></td>
 </tr>
 <tr>
